@@ -1,0 +1,23 @@
+{
+	"name": "boilerplate",
+	"version": "1.0.0",
+	"description": "Project about managing packages with npm from freecodecamp",
+	"homepage": "https://github.com/freeCodeCamp/boilerplate-npm#readme",
+	"bugs": {
+		"url": "https://github.com/freeCodeCamp/boilerplate-npm/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/freeCodeCamp/boilerplate-npm.git"
+	},
+	"license": "ISC",
+	"author": "Gustavo",
+	"type": "commonjs",
+	"main": "server.js",
+	"scripts": {
+		"start": "node server.js"
+	},
+	"dependencies": {
+		"express": "^4.14.0"
+	}
+}
